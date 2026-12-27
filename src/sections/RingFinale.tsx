@@ -127,7 +127,7 @@ export default function RingFinale() {
                   transform: 'scale(1.5)',
                 }} />
                 <img
-                  src={`${import.meta.env.BASE_URL}images/ring.png`}
+                  src={`${import.meta.env.BASE_URL}images/ring.webp`}
                   alt="خاتم الحب"
                   className="w-40 h-40 md:w-56 md:h-56 mx-auto relative"
                   style={{

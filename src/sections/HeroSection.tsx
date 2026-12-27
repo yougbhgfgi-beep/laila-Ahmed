@@ -106,10 +106,10 @@ export default function HeroSection() {
         {showSubtitle && (
           <div className="animate-fade-in-up">
             <p className="font-cairo text-xl md:text-2xl text-warm-cream/90 mb-2">
-              حبيب قلبي وعيوني، أهلاً بيك في عالمنا
+              أهلاً بيك يا حبيبي
             </p>
-            <p className="font-vibes text-xl md:text-2xl text-gold-accent mt-1">
-              من {GIRL_NAME} ليك
+            <p className="font-vibes text-2xl md:text-3xl text-gold-accent mt-1">
+              {GIRL_NAME} ♥ {BOY_NAME}
             </p>
             <div className="flex items-center justify-center gap-3 mt-4">
               <div className="w-16 h-px bg-gold-accent/60" />

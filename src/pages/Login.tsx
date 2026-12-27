@@ -63,12 +63,12 @@ export default function Login() {
 
         {/* Title */}
         <h1 className="font-amiri text-3xl md:text-4xl font-bold text-dark-plum text-center mb-2">
-          أهلاً بيك يا {BOY_NAME}
+          أهلاً بيك يا حبيبي
         </h1>
         
         {/* Subtitle */}
         <p className="font-cairo text-dusty-mauve text-center mb-8 text-sm">
-          رسالة من {GIRL_NAME} ليك... أدخل كلمة السر
+          يا {BOY_NAME}، رسالة من {GIRL_NAME} ليك... أدخل كلمة السر
         </p>
 
         {/* Gold line */}
