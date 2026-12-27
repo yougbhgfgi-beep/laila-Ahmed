@@ -91,7 +91,7 @@ export default function Envelope() {
             width="260"
             height="180"
             viewBox="0 0 300 200"
-            className={`transition-transform duration-1000 ${isOpen ? 'scale-95' : ''} w-[220px] md:w-[300px]`}
+            className={`transition-transform duration-1000 ${isOpen ? 'scale-95' : ''} w-[220px] md:w-[300px] h-auto`}
           >
             <rect x="10" y="80" width="280" height="110" rx="5" fill="#D4A853" />
             <rect x="10" y="80" width="280" height="110" rx="5" fill="url(#envelopeGrad)" />

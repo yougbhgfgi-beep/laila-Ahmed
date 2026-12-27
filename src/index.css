@@ -195,7 +195,18 @@ html {
 @media (max-width: 640px) {
   html {
     font-size: 15px;
+    -webkit-text-size-adjust: 100%;
   }
+  button, a, input, video {
+    touch-action: manipulation;
+  }
+  .fixed {
+    max-width: 100%;
+  }
+}
+
+html, body {
+  overscroll-behavior-y: none;
 }
 
 /* Fix for mobile 100vh */

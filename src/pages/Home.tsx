@@ -36,9 +36,9 @@ function LoveNotification() {
   if (!show) return null
 
   return (
-    <div className="fixed top-6 left-1/2 -translate-x-1/2 z-[60] animate-fade-in-up">
+    <div className="fixed top-4 md:top-6 left-1/2 -translate-x-1/2 z-[60] animate-fade-in-up w-[calc(100%-2rem)] max-w-md">
       <div
-        className="px-6 py-3 rounded-2xl text-center shadow-xl"
+        className="px-4 md:px-6 py-2.5 md:py-3 rounded-2xl text-center shadow-xl"
         style={{
           background: 'rgba(255, 248, 245, 0.95)',
           border: '1px solid rgba(212, 168, 83, 0.4)',
@@ -103,11 +103,15 @@ function NavDots() {
         <button
           key={id}
           onClick={() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })}
-          className={`w-2 h-2 md:w-2.5 md:h-2.5 rounded-full transition-all duration-300 ${
-            i === active ? 'bg-gold-accent scale-125' : 'bg-warm-cream/30 hover:bg-warm-cream/60'
-          }`}
+          className="p-1.5 flex items-center justify-center"
           aria-label={`الذهاب إلى القسم ${i + 1}`}
-        />
+        >
+          <span
+            className={`w-2 h-2 md:w-2.5 md:h-2.5 rounded-full transition-all duration-300 ${
+              i === active ? 'bg-gold-accent scale-125' : 'bg-warm-cream/30 hover:bg-warm-cream/60'
+            }`}
+          />
+        </button>
       ))}
     </div>
   )

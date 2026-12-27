@@ -29,12 +29,12 @@ export default function TimeCounter() {
   return (
     <section className="py-12 px-4 relative" style={{ background: 'linear-gradient(135deg, #4A2C3F 0%, #2D1B2E 100%)' }}>
       <div className="max-w-lg mx-auto">
-        <div className="flex items-center justify-center gap-2 mb-2">
-          <Clock className="w-5 h-5 text-gold-accent" />
-          <p className="font-amiri text-lg text-warm-cream/80">
+        <div className="flex items-center justify-center gap-1.5 md:gap-2 mb-2 text-center">
+          <Clock className="w-4 h-4 md:w-5 md:h-5 text-gold-accent shrink-0" />
+          <p className="font-amiri text-sm md:text-lg text-warm-cream/80">
             منذ {START_DATE_DISPLAY}، أول يوم جمعنا يا {BOY_NAME}
           </p>
-          <Clock className="w-5 h-5 text-gold-accent" />
+          <Clock className="w-4 h-4 md:w-5 md:h-5 text-gold-accent shrink-0" />
         </div>
         <div className="grid grid-cols-4 gap-2 md:gap-3 mt-6" dir="ltr">
           {items.map((item) => (

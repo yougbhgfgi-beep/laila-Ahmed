@@ -106,7 +106,7 @@ export default function RingFinale() {
 
             <button
               onClick={handleReveal}
-              className="px-12 py-4 rounded-full bg-gradient-to-r from-deep-rose to-[#D4687A] text-white font-cairo font-bold text-lg shadow-romantic hover:scale-105 hover:shadow-xl transition-all duration-300 flex items-center gap-3 mx-auto group"
+              className="px-6 md:px-12 py-3.5 md:py-4 rounded-full bg-gradient-to-r from-deep-rose to-[#D4687A] text-white font-cairo font-bold text-base md:text-lg shadow-romantic hover:scale-105 hover:shadow-xl transition-all duration-300 flex items-center gap-2 md:gap-3 mx-auto group"
             >
               <Heart className="w-5 h-5 group-hover:scale-125 transition-transform" fill="currentColor" />
               اكتشف المفاجأة
@@ -140,7 +140,7 @@ export default function RingFinale() {
             {showMessage && (
               <div className="animate-fade-in-up max-w-md mx-auto">
                 <div
-                  className="p-8 md:p-10 rounded-3xl relative"
+                  className="p-5 md:p-10 rounded-3xl relative"
                   style={{
                     background: 'linear-gradient(135deg, rgba(255, 248, 245, 0.97), rgba(255, 240, 235, 0.97))',
                     border: '2px solid #D4A853',
