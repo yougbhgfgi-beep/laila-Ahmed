@@ -1,0 +1,9 @@
+node_modules
+dist
+.vite
+*.local
+
+# نسخ أصلية مرفوعة من المستخدم (موجودة داخل public)
+Albumaty.Com_bhaa_sltan_ana_dhrk.mp3
+WhatsApp Video 2026-02-08 at 4.35.48 PM.mp4
+خخخ/
