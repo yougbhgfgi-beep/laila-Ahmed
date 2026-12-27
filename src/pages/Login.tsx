@@ -102,7 +102,7 @@ export default function Login() {
 
           {/* Hint */}
           <p className="font-cairo text-xs text-dusty-mauve/60 text-center">
-            تلميح: {PASSWORD} ❤️
+            مفتاح قلبك عندك أنت يا {BOY_NAME} ❤️
           </p>
 
           <button
