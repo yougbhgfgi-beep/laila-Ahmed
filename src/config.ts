@@ -7,14 +7,16 @@ export const PASSWORD = 'Love'
 export const START_DATE = '2026-05-28T00:00:00'
 export const START_DATE_DISPLAY = '28/5/2026'
 
-export const HERO_BG = '/images/photo-1.jpeg'
-export const LOGIN_BG = '/images/photo-4.jpeg'
+const asset = (path: string) => `${import.meta.env.BASE_URL}${path}`
+
+export const HERO_BG = asset('images/photo-1.jpeg')
+export const LOGIN_BG = asset('images/photo-4.jpeg')
 
 export const PHOTOS = [
-  { src: '/images/photo-1.jpeg', title: 'نبضك يا Ahmed' },
-  { src: '/images/photo-2.jpeg', title: 'قصة حبنا معاك' },
-  { src: '/images/photo-3.jpeg', title: 'أحلى لحظات معاك' },
-  { src: '/images/photo-4.jpeg', title: 'سكة العمر معاك' },
+  { src: asset('images/photo-1.jpeg'), title: 'نبضك يا Ahmed' },
+  { src: asset('images/photo-2.jpeg'), title: 'قصة حبنا معاك' },
+  { src: asset('images/photo-3.jpeg'), title: 'أحلى لحظات معاك' },
+  { src: asset('images/photo-4.jpeg'), title: 'سكة العمر معاك' },
 ]
 
 export const MAIN_MESSAGE = [

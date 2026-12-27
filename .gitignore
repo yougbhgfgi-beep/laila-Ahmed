@@ -2,6 +2,7 @@ node_modules
 dist
 .vite
 *.local
+*.tsbuildinfo
 
 # نسخ أصلية مرفوعة من المستخدم (موجودة داخل public)
 Albumaty.Com_bhaa_sltan_ana_dhrk.mp3
